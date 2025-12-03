@@ -1,0 +1,31 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none' # Prevents accidental publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: "^3.7.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^1.0.0
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.0.15
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.9.2  # เพิ่มเวอร์ชันล่าสุดที่รองรับ
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"  # ตำแหน่งไอคอนใหม่
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
